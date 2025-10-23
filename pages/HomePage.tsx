@@ -20,7 +20,7 @@ export default function HomePage() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 bg-black opacity-50 z-10"></div>
         <img
-          src="https://picsum.photos/seed/camerafocus/1920/1080"
+          src="https://img.freepik.com/premium-photo/photo-studio-setup-with-lighting-equipment-chairs-perfect-photography-projects_153912-145795.jpg"
           alt="Modern photography studio"
           className="absolute inset-0 w-full h-full object-cover"
         />

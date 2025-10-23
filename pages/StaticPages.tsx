@@ -34,12 +34,12 @@ export const PackagesPage: React.FC = () => (
 // --- Gallery Page ---
 export const GalleryPage: React.FC = () => {
   const images = [
-    { seed: "portrait", w: 800, h: 1200, alt: "Dramatic studio portrait" },
-    { seed: "fashion", w: 1200, h: 800, alt: "High-fashion shoot with colored backdrop" },
-    { seed: "product", w: 800, h: 800, alt: "Clean product photography shot" },
-    { seed: "creative", w: 1200, h: 800, alt: "Creative lighting setup in the studio" },
-    { seed: "band", w: 1200, h: 800, alt: "Band photoshoot with multiple lights" },
-    { seed: "dance", w: 800, h: 1200, alt: "Dancer captured mid-motion" },
+    { src: "https://images.unsplash.com/photo-1544005313-94ddf0286de2?q=80&w=800&auto=format&fit=crop", alt: "Dramatic studio portrait" },
+    { src: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop", alt: "High-fashion shoot with colored backdrop" },
+    { src: "https://images.unsplash.com/photo-1612817288484-6f916006741a?q=80&w=800&auto=format&fit=crop", alt: "Clean product photography shot" },
+    { src: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=800&auto=format&fit=crop", alt: "Creative lighting setup in the studio" },
+    { src: "https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=1200&auto=format&fit=crop", alt: "Band photoshoot with multiple lights" },
+    { src: "https://images.unsplash.com/photo-1544621037-975e5a260846?q=80&w=1200&auto=format&fit=crop", alt: "Dancer captured mid-motion" },
   ];
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:py-16">
@@ -49,7 +49,7 @@ export const GalleryPage: React.FC = () => {
       </p>
       <div className="mt-12 columns-1 sm:columns-2 md:columns-3 gap-4">
         {images.map((img, i) => (
-          <img key={i} src={`https://picsum.photos/seed/${img.seed}/${img.w}/${img.h}`} alt={img.alt} className="mb-4 rounded-lg shadow-lg w-full h-auto align-middle transition-transform hover:scale-105" />
+          <img key={i} src={img.src} alt={img.alt} className="mb-4 rounded-lg shadow-lg w-full h-auto align-middle transition-transform hover:scale-105" />
         ))}
       </div>
     </div>
